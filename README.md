@@ -27,8 +27,8 @@ An interactive view of key data that turns raw numbers into clear insights for d
 - **Focus:** Data analysis, performance reporting, business decisions
 <!-- Add: dashboard name, dataset, tool used, 2-3 key insights, screenshot and link -->
 
-### 🍫 STP Analysis: Cadbury
-A study of how Cadbury segments its market, selects target audiences and positions its brand.
+### 🍫 Cadbury Company Analysis: Marketing Environment
+A study of how micro and macro environmental factors influence Cadbury’s marketing strategy and brand success.
 
 - **Focus:** Market research, customer segmentation, target identification, positioning
 <!-- Add: your key finding, your recommendation and the report link -->
